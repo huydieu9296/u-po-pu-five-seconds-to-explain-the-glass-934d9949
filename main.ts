@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 // for itself five seconds after sweeping a glass off the table.
 // No apology, no confession — just the most convincing excuse.
 const ENTRY =
-  "That glass was clearly plotting against me, so I conducted a gravity inspection — and frankly, it failed the test spectacularly.";
+  "It was sitting in my sunbeam, so I evicted it — the crash was just its dramatic exit interview.";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 

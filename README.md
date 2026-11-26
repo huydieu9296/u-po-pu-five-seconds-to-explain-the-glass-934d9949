@@ -8,9 +8,9 @@ One sentence, at most 200 characters, in the voice of a house cat five seconds a
 
 ## Entry
 
-> That glass was clearly plotting against me, so I conducted a gravity inspection — and frankly, it failed the test spectacularly.
+> It was sitting in my sunbeam, so I evicted it — the crash was just its dramatic exit interview.
 
-128 characters, one line.
+95 characters, one line.
 
 ## Run
 
